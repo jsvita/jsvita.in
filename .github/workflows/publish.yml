@@ -19,24 +19,35 @@ jobs:
         run: |
           set -euo pipefail
           BASE="https://site-33f421670a9247609ae254c754fec65b.freebuff.page"
+          curl -fsSL --max-time 60 --retry 3 "$BASE/files.txt" -o /tmp/files.txt
+          curl -fsSL --max-time 60 --retry 3 "$BASE/redirects.txt" -o /tmp/redirects.txt
           git show HEAD:.github/workflows/publish.yml > /tmp/publish.yml
           find . -mindepth 1 -maxdepth 1 ! -name .git ! -name CNAME -exec rm -rf {} +
           mkdir -p .github/workflows
           cp /tmp/publish.yml .github/workflows/publish.yml
           touch .nojekyll
+          cp /tmp/files.txt files.txt
+          cp /tmp/redirects.txt redirects.txt
           get() { mkdir -p "$(dirname "$2")"; curl -fsSL --max-time 60 --retry 3 "$BASE$1" -o "$2"; }
-          get "/" "index.html"
-          for p in founder admin web-development ai-automation branding consultation connect privacy terms thankyou; do get "/$p" "$p.html"; done
-          for p in cafe salon interiors; do get "/demos/$p" "demos/$p.html"; done
-          for f in jsv-common.js jsvita-logo.svg favicon.svg icon-512.png apple-touch-icon.png jsvita-og.png og-image.png llms.txt manifest.json robots.txt sitemap.xml assets/jsvita-system.css assets/jsvita-system.js; do get "/$f" "$f"; done
-          for f in cafe-food cafe-hero cafe-latte interiors-bedroom interiors-hero interiors-kitchen salon-hero salon-spa; do get "/demos/img/$f.jpg" "demos/img/$f.jpg"; done
-          for f in dm-sans-latin-ext-wght-normal-BOFOeGcA dm-sans-latin-wght-normal-Xz1IZZA0 jetbrains-mono-cyrillic-wght-normal-D73BlboJ jetbrains-mono-greek-wght-normal-Bw9x6K1M jetbrains-mono-latin-ext-wght-normal-DBQx-q_a jetbrains-mono-latin-wght-normal-B9CIFXIH jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq playfair-display-cyrillic-wght-normal-5WvUvBgz playfair-display-latin-ext-wght-normal-CT1r92Rl playfair-display-latin-wght-normal-BOwq7MWX playfair-display-vietnamese-wght-normal-Cabi7G8-; do get "/assets/$f.woff2" "assets/$f.woff2"; done
+          while IFS= read -r p; do
+            [ -n "$p" ] || continue
+            case "$p" in
+              index.html) get "/" "index.html" ;;
+              *.html) get "/${p%.html}" "$p" ;;
+              *) get "/$p" "$p" ;;
+            esac
+          done < /tmp/files.txt
+          while read -r from to; do
+            [ -n "$from" ] || continue
+            mkdir -p "$(dirname "$from")"
+            printf '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="robots" content="noindex">\n<meta http-equiv="refresh" content="0; url=%s">\n<link rel="canonical" href="https://jsvita.in%s">\n<title>Page moved — JSVita</title>\n<script>location.replace("%s"+location.search+location.hash);</script>\n</head>\n<body><p>This page moved to <a href="%s">https://jsvita.in%s</a>.</p></body>\n</html>\n' "$to" "$to" "$to" "$to" "$to" > "$from.html"
+          done < /tmp/redirects.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Publish the new JSVita site"
+            git commit -m "Publish the JSVita site"
             git push
           fi
