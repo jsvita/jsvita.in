@@ -42,8 +42,8 @@
     /* Hero */
     .hero{position:relative;padding-top:calc(var(--jv-header-h) + clamp(56px,8vw,104px));padding-bottom:clamp(48px,6vw,88px);overflow:hidden}
     .hero::before{content:"";position:absolute;inset:0;background:
-      radial-gradient(60% 70% at 82% 8%,rgba(212,175,55,.11),transparent 62%),
-      radial-gradient(40% 50% at 0% 100%,rgba(212,175,55,.05),transparent 60%);pointer-events:none}
+      radial-gradient(60% 70% at 82% 8%,rgba(79,168,255,.11),transparent 62%),
+      radial-gradient(40% 50% at 0% 100%,rgba(79,168,255,.05),transparent 60%);pointer-events:none}
     .hero__grid{position:relative;display:grid;gap:clamp(40px,5vw,72px);align-items:center}
     @media (min-width:1000px){.hero__grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}}
     .hero__copy{display:grid;gap:26px;justify-items:start}
@@ -61,13 +61,13 @@
       background:
         linear-gradient(var(--jv-line) 1px,transparent 1px) 0 0/100% 25%,
         linear-gradient(90deg,var(--jv-line) 1px,transparent 1px) 0 0/25% 100%,
-        radial-gradient(circle at 50% 50%,rgba(212,175,55,.20),rgba(212,175,55,.08) 40%,transparent 68%),
+        radial-gradient(circle at 50% 50%,rgba(79,168,255,.20),rgba(79,168,255,.08) 40%,transparent 68%),
         var(--jv-surface);
     }
     .emblem::after{content:"";position:absolute;inset:22px;border:1px solid rgba(255,255,255,.06);pointer-events:none}
-    .emblem__ring{position:absolute;top:50%;left:50%;border-radius:50%;border:1px solid rgba(212,175,55,.26);transform:translate(-50%,-50%);pointer-events:none}
+    .emblem__ring{position:absolute;top:50%;left:50%;border-radius:50%;border:1px solid rgba(79,168,255,.26);transform:translate(-50%,-50%);pointer-events:none}
     .emblem__ring--1{width:44%;height:44%}
-    .emblem__ring--2{width:66%;height:66%;border-style:dashed;border-color:rgba(212,175,55,.30)}
+    .emblem__ring--2{width:66%;height:66%;border-style:dashed;border-color:rgba(79,168,255,.30)}
     .emblem__ring--3{width:88%;height:88%;border-color:rgba(255,255,255,.06)}
     .emblem__logo{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30%;height:auto;filter:drop-shadow(0 16px 42px rgba(30,120,255,.35)) drop-shadow(0 0 28px rgba(30,120,255,.14))}
     .emblem__tag{position:absolute;font-family:var(--jv-font-mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--jv-text-2);white-space:nowrap}
@@ -88,7 +88,7 @@
     }
     @media (min-width:860px){
       .svc-row{grid-template-columns:64px minmax(0,1.05fr) minmax(0,1.25fr) auto;align-items:start;gap:32px}
-      .svc-row:hover{padding-left:14px;padding-right:0;background:linear-gradient(90deg,rgba(212,175,55,.05),transparent 70%)}
+      .svc-row:hover{padding-left:14px;padding-right:0;background:linear-gradient(90deg,rgba(79,168,255,.05),transparent 70%)}
     }
     .svc-row__num{font-family:var(--jv-font-mono);font-size:11px;letter-spacing:.18em;color:var(--jv-gold);padding-top:6px}
     .svc-row h3{font-family:var(--jv-font-display);font-size:clamp(1.35rem,2vw,1.75rem);font-weight:700;line-height:1.15}
@@ -106,7 +106,7 @@
     .case{background:var(--jv-surface);padding:clamp(22px,2.6vw,34px);display:flex;flex-direction:column;gap:20px;transition:background .3s ease}
     .case:hover{background:var(--jv-surface-2)}
     .case__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-    .case__num{font-family:var(--jv-font-display);font-size:2rem;font-weight:600;line-height:1;color:rgba(212,175,55,.55)}
+    .case__num{font-family:var(--jv-font-display);font-size:2rem;font-weight:600;line-height:1;color:rgba(79,168,255,.55)}
     .case__kind{font-family:var(--jv-font-mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--jv-gold);text-align:right}
     .case h3{font-size:clamp(1.35rem,2vw,1.7rem);line-height:1.15}
     .case__art{aspect-ratio:16/7;border:1px solid var(--jv-line);border-radius:var(--jv-radius);overflow:hidden;background:#070707}
@@ -130,7 +130,7 @@
     @media (min-width:1100px){.price-grid{grid-template-columns:repeat(4,1fr)}}
     .price{position:relative;background:var(--jv-surface);padding:clamp(24px,2.4vw,32px);display:flex;flex-direction:column;gap:14px;transition:background .3s ease}
     .price:hover{background:var(--jv-surface-2)}
-    .price--featured{background:linear-gradient(180deg,rgba(212,175,55,.09),var(--jv-surface) 55%)}
+    .price--featured{background:linear-gradient(180deg,rgba(79,168,255,.09),var(--jv-surface) 55%)}
     .price__flag{align-self:flex-start;white-space:nowrap;background:var(--jv-gold);color:#0A0A0A;font-family:var(--jv-font-mono);font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;margin-bottom:4px}
     .price h3{font-family:var(--jv-font-display);font-size:1.4rem;font-weight:700;line-height:1.15;padding-right:40px}
     .price__for{color:var(--jv-text-2);font-size:13.5px;line-height:1.6;min-height:2.9em}
@@ -155,7 +155,7 @@
     .network{display:grid;gap:22px}
     .network__card{display:grid;gap:24px;border:1px solid var(--jv-line);border-radius:var(--jv-radius-lg);background:var(--jv-surface);padding:clamp(24px,3.4vw,44px)}
     @media (min-width:760px){.network__card{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:36px}}
-    .network__avatar{width:84px;height:84px;border:1px solid var(--jv-line-gold);border-radius:50%;display:grid;place-items:center;font-family:var(--jv-font-display);font-size:2rem;color:var(--jv-gold);background:radial-gradient(circle at 35% 30%,rgba(212,175,55,.16),transparent 70%)}
+    .network__avatar{width:84px;height:84px;border:1px solid var(--jv-line-gold);border-radius:50%;display:grid;place-items:center;font-family:var(--jv-font-display);font-size:2rem;color:var(--jv-gold);background:radial-gradient(circle at 35% 30%,rgba(79,168,255,.16),transparent 70%)}
     .network__role{font-family:var(--jv-font-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--jv-gold);margin:0}
     .network h3{margin-top:8px;font-size:clamp(1.5rem,2.4vw,2rem)}
     .network p{margin-top:10px;color:var(--jv-text-2);font-size:15px;line-height:1.7;max-width:60ch}
@@ -484,7 +484,7 @@
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="jvGold" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#FFFFFF"/><stop offset=".25" stop-color="#F7D774"/><stop offset=".6" stop-color="#D4AF37"/><stop offset=".85" stop-color="#E5C158"/><stop offset="1" stop-color="#FFF6D8"/>
+        <stop offset="0" stop-color="#FFFFFF"/><stop offset=".25" stop-color="#9AD3FF"/><stop offset=".6" stop-color="#4FA8FF"/><stop offset=".85" stop-color="#6FBAFF"/><stop offset="1" stop-color="#D9EEFF"/>
       </linearGradient>
     </defs>
   </svg>
@@ -673,14 +673,14 @@
               <svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMid slice">
                 <rect width="480" height="210" fill="#070707"/>
                 <g stroke="rgba(255,255,255,.07)"><path d="M0 52h480M0 105h480M0 157h480M120 0v210M240 0v210M360 0v210"/></g>
-                <circle cx="380" cy="52" r="64" fill="none" stroke="rgba(212,175,55,.28)"/>
-                <circle cx="380" cy="52" r="40" fill="none" stroke="rgba(212,175,55,.5)" stroke-dasharray="3 6"/>
-                <rect x="36" y="36" width="150" height="10" rx="2" fill="#D4AF37"/>
+                <circle cx="380" cy="52" r="64" fill="none" stroke="rgba(79,168,255,.28)"/>
+                <circle cx="380" cy="52" r="40" fill="none" stroke="rgba(79,168,255,.5)" stroke-dasharray="3 6"/>
+                <rect x="36" y="36" width="150" height="10" rx="2" fill="#4FA8FF"/>
                 <rect x="36" y="58" width="98" height="6" rx="2" fill="rgba(255,255,255,.28)"/>
-                <path d="M36 128 L88 112 L140 120 L192 96 L244 104" fill="none" stroke="#E8C55A" stroke-width="2"/>
-                <rect x="36" y="152" width="44" height="22" rx="2" fill="rgba(212,175,55,.22)" stroke="rgba(212,175,55,.5)"/>
-                <rect x="92" y="152" width="44" height="22" rx="2" fill="rgba(212,175,55,.14)" stroke="rgba(212,175,55,.35)"/>
-                <rect x="148" y="152" width="44" height="22" rx="2" fill="rgba(212,175,55,.08)" stroke="rgba(212,175,55,.25)"/>
+                <path d="M36 128 L88 112 L140 120 L192 96 L244 104" fill="none" stroke="#82C6FF" stroke-width="2"/>
+                <rect x="36" y="152" width="44" height="22" rx="2" fill="rgba(79,168,255,.22)" stroke="rgba(79,168,255,.5)"/>
+                <rect x="92" y="152" width="44" height="22" rx="2" fill="rgba(79,168,255,.14)" stroke="rgba(79,168,255,.35)"/>
+                <rect x="148" y="152" width="44" height="22" rx="2" fill="rgba(79,168,255,.08)" stroke="rgba(79,168,255,.25)"/>
               </svg>
             </div>
             <dl class="case__rows">
@@ -703,14 +703,14 @@
               <svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMid slice">
                 <rect width="480" height="210" fill="#070707"/>
                 <g stroke="rgba(255,255,255,.07)"><path d="M0 52h480M0 105h480M0 157h480M120 0v210M240 0v210M360 0v210"/></g>
-                <rect x="36" y="34" width="180" height="142" rx="3" fill="rgba(255,255,255,.02)" stroke="rgba(212,175,55,.35)"/>
-                <rect x="54" y="54" width="90" height="8" rx="2" fill="#D4AF37"/>
+                <rect x="36" y="34" width="180" height="142" rx="3" fill="rgba(255,255,255,.02)" stroke="rgba(79,168,255,.35)"/>
+                <rect x="54" y="54" width="90" height="8" rx="2" fill="#4FA8FF"/>
                 <rect x="54" y="74" width="144" height="5" rx="2" fill="rgba(255,255,255,.22)"/>
                 <rect x="54" y="88" width="120" height="5" rx="2" fill="rgba(255,255,255,.16)"/>
                 <rect x="54" y="102" width="132" height="5" rx="2" fill="rgba(255,255,255,.16)"/>
-                <circle cx="72" cy="144" r="4" fill="#D4AF37"/><rect x="86" y="140" width="94" height="7" rx="2" fill="rgba(255,255,255,.2)"/>
-                <circle cx="360" cy="70" r="34" fill="none" stroke="rgba(212,175,55,.28)"/>
-                <path d="M360 46v48M336 70h48" stroke="rgba(212,175,55,.55)" stroke-width="2"/>
+                <circle cx="72" cy="144" r="4" fill="#4FA8FF"/><rect x="86" y="140" width="94" height="7" rx="2" fill="rgba(255,255,255,.2)"/>
+                <circle cx="360" cy="70" r="34" fill="none" stroke="rgba(79,168,255,.28)"/>
+                <path d="M360 46v48M336 70h48" stroke="rgba(79,168,255,.55)" stroke-width="2"/>
                 <rect x="304" y="130" width="112" height="7" rx="2" fill="rgba(255,255,255,.16)"/>
                 <rect x="304" y="146" width="80" height="7" rx="2" fill="rgba(255,255,255,.1)"/>
               </svg>
@@ -735,10 +735,10 @@
               <svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMid slice">
                 <rect width="480" height="210" fill="#070707"/>
                 <g stroke="rgba(255,255,255,.07)"><path d="M0 52h480M0 105h480M0 157h480M120 0v210M240 0v210M360 0v210"/></g>
-                <path d="M120 160V84l120-42 120 42v76" fill="none" stroke="rgba(212,175,55,.55)" stroke-width="1.6"/>
-                <path d="M150 160v-64h180v64" fill="none" stroke="rgba(212,175,55,.3)" stroke-width="1.2"/>
-                <circle cx="240" cy="114" r="16" fill="none" stroke="#D4AF37" stroke-width="1.6"/>
-                <path d="M232 114l6 6 11-12" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M120 160V84l120-42 120 42v76" fill="none" stroke="rgba(79,168,255,.55)" stroke-width="1.6"/>
+                <path d="M150 160v-64h180v64" fill="none" stroke="rgba(79,168,255,.3)" stroke-width="1.2"/>
+                <circle cx="240" cy="114" r="16" fill="none" stroke="#4FA8FF" stroke-width="1.6"/>
+                <path d="M232 114l6 6 11-12" fill="none" stroke="#4FA8FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 <rect x="48" y="44" width="70" height="6" rx="2" fill="rgba(255,255,255,.2)"/>
                 <rect x="362" y="44" width="70" height="6" rx="2" fill="rgba(255,255,255,.2)"/>
                 <rect x="48" y="168" width="88" height="5" rx="2" fill="rgba(255,255,255,.1)"/>
@@ -765,18 +765,18 @@
               <svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMid slice">
                 <rect width="480" height="210" fill="#070707"/>
                 <g stroke="rgba(255,255,255,.07)"><path d="M0 52h480M0 105h480M0 157h480M120 0v210M240 0v210M360 0v210"/></g>
-                <rect x="120" y="30" width="240" height="150" rx="4" fill="rgba(255,255,255,.02)" stroke="rgba(212,175,55,.4)"/>
-                <rect x="120" y="30" width="240" height="26" rx="4" fill="rgba(212,175,55,.08)"/>
-                <circle cx="138" cy="43" r="3" fill="#D4AF37"/><circle cx="150" cy="43" r="3" fill="rgba(212,175,55,.55)"/><circle cx="162" cy="43" r="3" fill="rgba(212,175,55,.3)"/>
-                <rect x="140" y="76" width="88" height="9" rx="2" fill="#D4AF37"/>
+                <rect x="120" y="30" width="240" height="150" rx="4" fill="rgba(255,255,255,.02)" stroke="rgba(79,168,255,.4)"/>
+                <rect x="120" y="30" width="240" height="26" rx="4" fill="rgba(79,168,255,.08)"/>
+                <circle cx="138" cy="43" r="3" fill="#4FA8FF"/><circle cx="150" cy="43" r="3" fill="rgba(79,168,255,.55)"/><circle cx="162" cy="43" r="3" fill="rgba(79,168,255,.3)"/>
+                <rect x="140" y="76" width="88" height="9" rx="2" fill="#4FA8FF"/>
                 <rect x="140" y="94" width="62" height="5" rx="2" fill="rgba(255,255,255,.24)"/>
-                <rect x="140" y="120" width="86" height="40" rx="3" fill="none" stroke="rgba(212,175,55,.35)"/>
-                <path d="M150 150l14-10 14 6 16-14 16 8" fill="none" stroke="#E8C55A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                <rect x="246" y="76" width="42" height="8" rx="2" fill="rgba(212,175,55,.6)"/>
+                <rect x="140" y="120" width="86" height="40" rx="3" fill="none" stroke="rgba(79,168,255,.35)"/>
+                <path d="M150 150l14-10 14 6 16-14 16 8" fill="none" stroke="#82C6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="246" y="76" width="42" height="8" rx="2" fill="rgba(79,168,255,.6)"/>
                 <rect x="298" y="76" width="42" height="8" rx="2" fill="rgba(255,255,255,.18)"/>
                 <rect x="246" y="96" width="94" height="5" rx="2" fill="rgba(255,255,255,.14)"/>
                 <rect x="246" y="110" width="72" height="5" rx="2" fill="rgba(255,255,255,.1)"/>
-                <rect x="246" y="134" width="94" height="26" rx="3" fill="rgba(212,175,55,.12)" stroke="rgba(212,175,55,.4)"/>
+                <rect x="246" y="134" width="94" height="26" rx="3" fill="rgba(79,168,255,.12)" stroke="rgba(79,168,255,.4)"/>
               </svg>
             </div>
             <dl class="case__rows">
@@ -1040,7 +1040,7 @@
     <!-- ============ CONSULTATION BAND ============ -->
     <section class="jv-section jv-rule" aria-labelledby="consult-title">
       <div class="jv-container">
-        <div class="jv-card jv-reveal" style="display:grid;gap:26px;justify-items:center;text-align:center;padding:clamp(32px,5vw,64px);border-color:var(--jv-line-gold);background:linear-gradient(180deg,rgba(212,175,55,.06),var(--jv-surface))">
+        <div class="jv-card jv-reveal" style="display:grid;gap:26px;justify-items:center;text-align:center;padding:clamp(32px,5vw,64px);border-color:var(--jv-line-gold);background:linear-gradient(180deg,rgba(79,168,255,.06),var(--jv-surface))">
           <p class="jv-eyebrow" style="justify-content:center">Free consultation</p>
           <h2 class="jv-h2" id="consult-title" style="max-width:20ch">Get a free project consultation.</h2>
           <p class="jv-lead" style="text-align:center">Discuss your website, automation, AI solution or digital growth strategy with JSVita. Free discovery call, project roadmap, transparent proposal — no obligation.</p>
