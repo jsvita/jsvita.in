@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101512" />
+  <title>Sattva Salon &amp; Spa — Hair, Skin &amp; Spa in Indiranagar | Demo by JSVita</title>
+  <script>if(/\.html$/.test(location.pathname))location.replace(location.pathname.replace(/\.html$/,"")+location.search+location.hash);</script>
+  <meta name="description" content="Sattva Salon & Spa — a calm neighbourhood salon in Indiranagar, Bengaluru. Hair, skin, spa and bridal services. Demo website concept built by JSVita." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://jsvita.in/demos/salon" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="JSVita — Demo websites" />
+  <meta property="og:title" content="Sattva Salon &amp; Spa — Hair, Skin &amp; Spa | Demo by JSVita" />
+  <meta property="og:description" content="A calm neighbourhood salon website concept — services, prices, spa and booking. Demo by JSVita." />
+  <meta property="og:url" content="https://jsvita.in/demos/salon" />
+  <meta property="og:image" content="https://jsvita.in/demos/img/salon-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sattva Salon & Spa — Demo Website Concept by JSVita" />
+  <meta name="twitter:description" content="A calm neighbourhood salon website concept — services, prices, spa and booking. Demo by JSVita." />
+  <meta name="twitter:image" content="https://jsvita.in/demos/img/salon-hero.jpg" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","url":"https://jsvita.in/demos/salon","name":"Sattva Salon & Spa — Hair, Skin & Spa in Indiranagar | Demo by JSVita","description":"Sattva Salon & Spa — a salon and spa website demo concept by JSVita. Demo only, not a real business.","inLanguage":"en-IN","isPartOf":{"@id":"https://jsvita.in/#site"},"about":{"@id":"https://jsvita.in/#org"},"primaryImageOfPage":"https://jsvita.in/demos/img/salon-hero.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"JSVita","item":"https://jsvita.in/"},{"@type":"ListItem","position":2,"name":"Demo websites","item":"https://jsvita.in/#demos"},{"@type":"ListItem","position":3,"name":"Sattva Salon & Spa","item":"https://jsvita.in/demos/salon"}]}]}
+  </script>
+  <style>
+    @font-face{font-family:"Playfair Display";font-style:normal;font-display:swap;font-weight:400 900;src:url(/assets/playfair-display-latin-wght-normal-BOwq7MWX.woff2) format("woff2-variations")}
+    @font-face{font-family:"DM Sans";font-style:normal;font-display:swap;font-weight:100 1000;src:url(/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2) format("woff2-variations")}
+    :root{--bg:#101512;--bg-2:#161D18;--ivory:#F3EFE7;--brass:#C9A86A;--brass-2:#DCC08A;--muted:#A9AFA5;--line:rgba(243,239,231,.13);--sage:#9CAB9B}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+    body{margin:0;background:var(--bg);color:var(--ivory);font-family:"DM Sans",system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}h1,h2,h3,p,figure{margin:0}
+    .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+    .topbar{background:#0B0F0C;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center;padding:9px 16px}
+    .topbar b{color:var(--brass);font-weight:600}
+    header.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+    .logo{display:inline-flex;flex-direction:column;line-height:1}
+    .logo b{font-family:"Playfair Display",Georgia,serif;font-size:1.55rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--ivory)}
+    .logo small{font-size:9px;letter-spacing:.34em;text-transform:uppercase;color:var(--brass);margin-top:5px;font-weight:600}
+    nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    nav ul a:hover{color:var(--brass)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brass);color:#101512;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:14px 26px;border:1px solid var(--brass);transition:background .2s,color .2s}
+    .btn:hover{background:var(--brass-2);border-color:var(--brass-2)}
+    .btn--line{background:transparent;color:var(--brass)}
+    .btn--line:hover{background:var(--brass);color:#101512}
+    .btn--sm{padding:11px 20px;font-size:11px}
+    .hero{display:grid;gap:42px;align-items:center;padding:52px 0 84px}
+    @media(min-width:920px){.hero{grid-template-columns:1fr 1fr;padding:76px 0 104px;gap:56px}}
+    .eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);font-weight:600}
+    .hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.7rem,7.4vw,4.7rem);line-height:1.02;margin:18px 0 22px;font-weight:500}
+    .hero h1 em{color:var(--brass);font-weight:400}
+    .hero p{color:var(--muted);max-width:46ch;font-size:1.05rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .hero-art{position:relative}
+    .hero-art figure{border-radius:240px 240px 6px 6px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/4.7;max-width:440px;margin-inline:auto;box-shadow:0 34px 80px -34px rgba(0,0,0,.95)}
+    .hero-art figure img{width:100%;height:100%;object-fit:cover}
+    .hero-art .seal{position:absolute;left:0;bottom:26px;width:118px;height:118px;border-radius:50%;background:rgba(16,21,18,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(201,168,106,.55);display:grid;place-items:center;text-align:center;font-family:"Playfair Display",Georgia,serif;font-size:.8rem;line-height:1.3;color:var(--brass);padding:12px}
+    @media (max-width:520px){.hero-art .seal{width:92px;height:92px;font-size:.68rem}}
+    .strip{display:flex;flex-wrap:wrap;gap:12px 38px;justify-content:space-between;padding:20px 0;border-block:1px solid var(--line);font-size:13px;color:var(--muted);letter-spacing:.04em}
+    .strip b{color:var(--brass);font-weight:600;margin-right:6px}
+    section{padding:82px 0}
+    .head{max-width:640px;margin-bottom:40px}
+    .head h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.95rem,4.2vw,2.9rem);line-height:1.1;margin-top:12px;font-weight:500}
+    .head p{color:var(--muted);margin-top:12px}
+    .list{display:grid;gap:0;border-top:1px solid var(--line)}
+    .row{display:grid;gap:4px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+    @media(min-width:780px){.row{grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr) auto;align-items:baseline}}
+    .row h3{font-family:"Playfair Display",Georgia,serif;font-size:1.35rem;font-weight:500;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    .row .tag{font-family:"DM Sans",system-ui,sans-serif;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);border:1px solid rgba(201,168,106,.5);padding:3px 8px;border-radius:999px;font-weight:600}
+    .row p{color:var(--muted);font-size:14.5px}
+    .row b{color:var(--brass);font-family:"Playfair Display",Georgia,serif;font-size:1.22rem;font-weight:500;white-space:nowrap}
+    .note{font-size:12.5px;color:var(--muted);margin-top:22px;opacity:.8}
+    .split{display:grid;gap:38px;align-items:center}
+    @media(min-width:920px){.split{grid-template-columns:1fr 1fr;gap:60px}}
+    .photo{overflow:hidden;border:1px solid var(--line)}
+    .photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+    .spa{background:var(--bg-2);border:1px solid var(--line);padding:clamp(26px,4vw,52px);display:grid;gap:34px;align-items:center}
+    @media(min-width:920px){.spa{grid-template-columns:1fr 1fr;gap:52px}}
+    .spa h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;margin:12px 0 14px;font-weight:500}
+    .spa p{color:var(--muted)}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+    .chips span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);border:1px solid rgba(201,168,106,.4);padding:8px 13px}
+    .steps{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+    @media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+    .step{background:var(--bg);padding:32px 28px}
+    .step span{font-family:"Playfair Display",Georgia,serif;font-size:1.9rem;color:var(--brass);display:block;margin-bottom:12px}
+    .step h3{font-family:"Playfair Display",Georgia,serif;font-size:1.32rem;margin-bottom:8px;font-weight:500}
+    .step p{color:var(--muted);font-size:14.5px}
+    .faq{display:grid;border-top:1px solid var(--line)}
+    details{border-bottom:1px solid var(--line);padding:18px 0}
+    summary{cursor:pointer;font-weight:600;font-size:16px;color:var(--ivory);list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";color:var(--brass);font-size:20px;font-weight:400;line-height:1}
+    details[open] summary::after{content:"–"}
+    details p{color:var(--muted);font-size:14.5px;margin-top:10px;max-width:70ch}
+    .cta{border:1px solid rgba(201,168,106,.4);background:linear-gradient(180deg,rgba(201,168,106,.09),var(--bg-2) 65%);padding:clamp(30px,5vw,62px);display:grid;gap:18px;justify-items:center;text-align:center}
+    .cta h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;max-width:22ch;font-weight:500}
+    .cta p{color:var(--muted);max-width:52ch}
+    footer{border-top:1px solid var(--line);padding:34px 0 84px;font-size:13px;color:var(--muted)}
+    .foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+    .foot a{color:var(--brass);text-decoration:underline;text-underline-offset:3px}
+    /* JSVita corner badge — transparent style */
+    .jv-demo-badge{position:fixed;left:14px;bottom:14px;z-index:80;display:flex;align-items:center;gap:8px;padding:7px 13px 7px 8px;border-radius:999px;background:rgba(10,10,10,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);color:#fff;font-family:"DM Sans",system-ui,sans-serif;font-size:11px;font-weight:600;line-height:1.2;text-decoration:none;box-shadow:0 10px 28px -12px rgba(0,0,0,.6);transition:background .25s,transform .25s}
+    .jv-demo-badge:hover{background:rgba(10,10,10,.68);transform:translateY(-2px);color:#fff}
+    .jv-demo-badge img{height:24px;width:auto;opacity:.9}
+    .jv-demo-badge small{display:block;font-size:9.5px;font-weight:400;opacity:.78;letter-spacing:.02em}
+    @media (max-width:680px){header.nav{flex-wrap:wrap}nav{display:none}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Tuesday – Sunday · <b>10 am – 8 pm</b> · 27, 12th Main, Indiranagar, Bengaluru</div>
+  <div class="wrap">
+    <header class="nav">
+      <a class="logo" href="#top" aria-label="Sattva Salon and Spa home"><b>Sattva</b><small>Salon &amp; Spa</small></a>
+      <nav aria-label="Salon menu">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#spa">Spa</a></li>
+          <li><a href="#ritual">The ritual</a></li>
+          <li><a href="#book">Book</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--sm" href="#services">See services</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" style="padding-top:26px" aria-labelledby="salon-title">
+        <div>
+          <p class="eyebrow">Hair · Skin · Spa · Bridal</p>
+          <h1 id="salon-title">Hair, skin <em>&amp; stillness.</em></h1>
+          <p>A quiet neighbourhood salon in Indiranagar for people who want their hair, skin and shoulders to feel looked after — by stylists who listen first and cut second.</p>
+          <div class="actions">
+            <a class="btn" href="#services">Services &amp; prices</a>
+            <a class="btn btn--line" href="#book">Book a visit</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <figure><img src="/demos/img/salon-hero.jpg" alt="Calm interior of Sattva Salon with arched mirrors and styling chairs" width="1280" height="691" fetchpriority="high" /></figure>
+          <span class="seal">Since 2019<br />Indiranagar</span>
+        </div>
+      </section>
+
+      <div class="strip" role="list" aria-label="Salon highlights">
+        <span role="listitem"><b>Open</b> Tue – Sun, 10 am – 8 pm</span>
+        <span role="listitem"><b>Walk-ins</b> welcome when a chair is free</span>
+        <span role="listitem"><b>Products</b> ammonia-free colour &amp; clean skincare</span>
+      </div>
+
+      <section id="services" aria-labelledby="services-title">
+        <div class="head">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Simple menu. Clear prices.</h2>
+          <p>No hidden charges. The price your stylist confirms before starting is the price at the counter.</p>
+        </div>
+        <div class="list">
+          <div class="row"><h3>Signature Cut <span class="tag">Popular</span></h3><p>Consultation, wash, precision cut and a clean finish with styling advice for home.</p><b>₹899</b></div>
+          <div class="row"><h3>Colour &amp; Gloss</h3><p>Root touch-up, global colour or gloss treatment with a bond-protecting finish.</p><b>From ₹2,499</b></div>
+          <div class="row"><h3>Keratin Smoothening</h3><p>Frizz control that lasts for months, with after-care guidance for the first wash.</p><b>From ₹3,999</b></div>
+          <div class="row"><h3>Brightening Facial</h3><p>Deep cleanse, exfoliation, massage and a vitamin-rich mask for an even glow.</p><b>₹1,499</b></div>
+          <div class="row"><h3>Head &amp; Shoulder Massage</h3><p>Warm oil, gentle pressure and twenty minutes of quiet. The best part of the week.</p><b>₹699</b></div>
+          <div class="row"><h3>Bridal &amp; Event Styling</h3><p>Hair and make-up planned around your outfit, venue and schedule. Trial included.</p><b>On request</b></div>
+        </div>
+        <p class="note">Demo price list — all amounts are placeholders for this concept website.</p>
+      </section>
+
+      <section id="spa" style="padding-top:8px" aria-labelledby="spa-title">
+        <div class="spa">
+          <figure class="photo"><img src="/demos/img/salon-spa.jpg" alt="Spa setting with rolled towels, warm stones and a candle" width="900" height="669" loading="lazy" /></figure>
+          <div>
+            <p class="eyebrow">The spa room</p>
+            <h2 id="spa-title">Twenty minutes that feel like a weekend.</h2>
+            <p>Step away from the traffic and the phone into a warm, dim room at the back of the salon. Warm oil, slow pressure and a cup of ginger tea afterwards.</p>
+            <p style="margin-top:12px">Every spa service starts with a short check-in: how your neck and shoulders have been feeling, how firm you like the pressure, and how much time you have.</p>
+            <div class="chips"><span>Head &amp; shoulder</span><span>Aroma massage</span><span>Foot reflexology</span><span>Face cleanup</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ritual" style="padding-top:8px" aria-labelledby="ritual-title">
+        <div class="head">
+          <p class="eyebrow">The Sattva ritual</p>
+          <h2 id="ritual-title">How a visit feels.</h2>
+        </div>
+        <div class="steps">
+          <article class="step"><span>01</span><h3>We listen</h3><p>Your stylist starts with a short consultation: hair history, routine, what you love and what you never want again.</p></article>
+          <article class="step"><span>02</span><h3>We plan</h3><p>You get a clear recommendation with the price and time it will take — before anything begins. No surprises at the counter.</p></article>
+          <article class="step"><span>03</span><h3>You relax</h3><p>Clean tools, fresh linen and a drink of your choice. After the service, we show you how to keep the look at home.</p></article>
+        </div>
+      </section>
+
+      <section id="book" style="border-top:1px solid var(--line)" aria-labelledby="book-title">
+        <div class="faq" style="margin-bottom:46px">
+          <details open>
+            <summary>Do I need an appointment?</summary>
+            <p>Walk-ins are welcome whenever a chair is free. For colour, keratin and spa services, booking a day ahead is best so the right stylist and room are ready for you.</p>
+          </details>
+          <details>
+            <summary>Which products do you use?</summary>
+            <p>Ammonia-free colour from trusted professional brands, sulphate-free home-care ranges, and clean skincare for facials. Your stylist will tell you exactly what is being used on your hair or skin.</p>
+          </details>
+          <details>
+            <summary>Can I bring a friend or family member?</summary>
+            <p>Yes — there is a small waiting lounge with tea and Wi-Fi. For bridal and group bookings, tell us in advance so we can plan the timing.</p>
+          </details>
+        </div>
+        <div class="cta">
+          <p class="eyebrow">Booking</p>
+          <h2 id="book-title">Your chair is ready when you are.</h2>
+          <p>Tuesday to Sunday, 10 am to 8 pm. Message us to check availability for your preferred stylist and time.</p>
+          <div class="actions" style="justify-content:center;margin-top:4px">
+            <a class="btn" href="/#contact">Start a project with JSVita</a>
+            <a class="btn btn--line" href="/#demos">See more demos</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="foot">
+        <span>© 2026 Sattva Salon &amp; Spa — a fictional demo website concept created by JSVita. Names, prices and details are placeholders.</span>
+        <span><a href="/#demos">All demos</a> · <a href="/">jsvita.in</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <a class="jv-demo-badge" href="/#contact" aria-label="Demo concept built by JSVita — start a project">
+    <img src="/jsvita-logo.svg" alt="" width="40" height="27" />
+    <span>Demo concept<small>Built by JSVita ↗</small></span>
+  </a>
+</body>
+</html>

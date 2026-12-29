@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1B120C" />
+  <title>Café ICO — Coffee, Breakfast &amp; Quick Bites in Indiranagar | Demo by JSVita</title>
+  <script>if(/\.html$/.test(location.pathname))location.replace(location.pathname.replace(/\.html$/,"")+location.search+location.hash);</script>
+  <meta name="description" content="Café ICO — a neighbourhood café in Indiranagar, Bengaluru. Small-batch coffee, all-day breakfast and quick bites. Demo website concept built by JSVita." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://jsvita.in/demos/cafe" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="JSVita — Demo websites" />
+  <meta property="og:title" content="Café ICO — Coffee, Breakfast &amp; Quick Bites | Demo by JSVita" />
+  <meta property="og:description" content="A neighbourhood café website concept — menu, photos, hours and ordering. Demo by JSVita." />
+  <meta property="og:url" content="https://jsvita.in/demos/cafe" />
+  <meta property="og:image" content="https://jsvita.in/demos/img/cafe-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Café ICO — Demo Website Concept by JSVita" />
+  <meta name="twitter:description" content="A neighbourhood café website concept — menu, photos, hours and ordering. Demo by JSVita." />
+  <meta name="twitter:image" content="https://jsvita.in/demos/img/cafe-hero.jpg" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","url":"https://jsvita.in/demos/cafe","name":"Café ICO — Coffee, Breakfast & Quick Bites in Indiranagar | Demo by JSVita","description":"Café ICO — a neighbourhood café website demo concept by JSVita. Demo only, not a real business.","inLanguage":"en-IN","isPartOf":{"@id":"https://jsvita.in/#site"},"about":{"@id":"https://jsvita.in/#org"},"primaryImageOfPage":"https://jsvita.in/demos/img/cafe-hero.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"JSVita","item":"https://jsvita.in/"},{"@type":"ListItem","position":2,"name":"Demo websites","item":"https://jsvita.in/#demos"},{"@type":"ListItem","position":3,"name":"Café ICO","item":"https://jsvita.in/demos/cafe"}]}]}
+  </script>
+  <style>
+    @font-face{font-family:"Playfair Display";font-style:normal;font-display:swap;font-weight:400 900;src:url(/assets/playfair-display-latin-wght-normal-BOwq7MWX.woff2) format("woff2-variations")}
+    @font-face{font-family:"DM Sans";font-style:normal;font-display:swap;font-weight:100 1000;src:url(/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2) format("woff2-variations")}
+    :root{--cream:#F5E6D3;--cream-2:#EAD8C0;--brown:#1B120C;--brown-2:#241710;--amber:#E0A458;--amber-2:#F0B76C;--muted:#C9B8A4;--line:rgba(245,230,211,.14)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--brown);color:var(--cream);font-family:"DM Sans",system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}h1,h2,h3,p,figure{margin:0}
+    .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+    .topbar{background:var(--brown-2);border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center;padding:9px 16px}
+    .topbar b{color:var(--amber);font-weight:600}
+    header.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+    .logo{font-family:"Playfair Display",Georgia,serif;font-size:1.5rem;font-weight:700;letter-spacing:.01em;display:inline-flex;align-items:center;gap:9px}
+    .logo i{width:11px;height:11px;border-radius:50%;background:var(--amber);display:inline-block}
+    .logo small{font-family:"DM Sans",system-ui,sans-serif;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);font-weight:700;margin-left:2px}
+    nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14.5px;color:var(--muted)}
+    nav ul a:hover{color:var(--cream)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--amber);color:#1B120C;font-weight:700;font-size:14px;padding:13px 24px;border-radius:999px;border:0;cursor:pointer;transition:background .2s,transform .2s}
+    .btn:hover{background:var(--amber-2)}
+    .btn--line{background:transparent;color:var(--cream);border:1px solid rgba(245,230,211,.35)}
+    .btn--line:hover{background:rgba(245,230,211,.08)}
+    .btn--sm{padding:10px 18px;font-size:13px}
+    .hero{padding:44px 0 76px;display:grid;gap:42px;align-items:center}
+    @media(min-width:920px){.hero{grid-template-columns:1.02fr .98fr;padding:64px 0 96px}}
+    .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);font-weight:700}
+    .hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.7rem,7.4vw,4.9rem);line-height:1.02;margin:16px 0 20px;font-weight:700}
+    .hero h1 em{color:var(--amber);font-weight:600}
+    .hero p{color:var(--muted);max-width:46ch;font-size:1.06rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .rating{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:13.5px;color:var(--muted)}
+    .rating span{color:var(--amber);letter-spacing:2px}
+    .hero-art{position:relative;padding-bottom:44px;padding-left:30px}
+    .hero-art .main{border-radius:14px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.9);aspect-ratio:16/10}
+    .hero-art .main img{width:100%;height:100%;object-fit:cover}
+    .hero-art .small{position:absolute;left:0;bottom:0;width:44%;border-radius:12px;overflow:hidden;border:4px solid var(--brown);box-shadow:0 18px 40px -18px rgba(0,0,0,.9);aspect-ratio:1/1}
+    .hero-art .small img{width:100%;height:100%;object-fit:cover}
+    .hero-art .chip{position:absolute;right:-6px;top:18px;background:rgba(27,18,12,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(224,164,88,.4);border-radius:999px;padding:8px 14px;font-size:11.5px;font-weight:600;color:var(--cream);letter-spacing:.02em}
+    .strip{display:grid;gap:1px;background:var(--line);border-block:1px solid var(--line)}
+    @media(min-width:760px){.strip{grid-template-columns:repeat(3,1fr)}}
+    .strip div{background:var(--brown);padding:20px 22px;display:flex;gap:14px;align-items:center;font-size:13.5px;color:var(--muted)}
+    .strip b{color:var(--cream);display:block;font-size:14.5px;font-weight:600}
+    .strip i{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(224,164,88,.4);color:var(--amber);font-style:normal;font-size:17px}
+    section{padding:78px 0}
+    .head{max-width:640px;margin-bottom:36px}
+    .head h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.95rem,4.2vw,2.9rem);line-height:1.1;margin-top:12px;font-weight:700}
+    .head p{color:var(--muted);margin-top:12px}
+    .menu{display:grid;gap:6px 52px}
+    @media(min-width:780px){.menu{grid-template-columns:1fr 1fr}}
+    .item{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px dashed rgba(245,230,211,.18)}
+    .item h3{font-family:"Playfair Display",Georgia,serif;font-size:1.22rem;font-weight:600;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .item .tag{font-family:"DM Sans",system-ui,sans-serif;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(224,164,88,.45);border-radius:999px;padding:3px 8px;font-weight:700}
+    .item p{font-size:13.5px;color:var(--muted);margin-top:3px}
+    .item b{color:var(--amber);font-family:"Playfair Display",Georgia,serif;font-size:1.18rem;white-space:nowrap}
+    .split{display:grid;gap:36px;align-items:center}
+    @media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:56px}}
+    .photo{border-radius:14px;overflow:hidden;aspect-ratio:4/3}
+    .photo img{width:100%;height:100%;object-fit:cover}
+    .story h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.12;margin:12px 0 16px;font-weight:700}
+    .story p{color:var(--muted);margin-bottom:14px}
+    .ticks{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+    .ticks li{position:relative;padding-left:26px;color:var(--cream);font-size:15px}
+    .ticks li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:7px;border-left:2px solid var(--amber);border-bottom:2px solid var(--amber);transform:rotate(-45deg)}
+    .visit{background:var(--brown-2);border:1px solid var(--line);border-radius:16px;padding:clamp(26px,4vw,48px);display:grid;gap:32px}
+    @media(min-width:860px){.visit{grid-template-columns:1.05fr .95fr;align-items:center}}
+    .visit h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;margin:12px 0 14px;font-weight:700}
+    .visit p{color:var(--muted)}
+    .hours{width:100%;border-collapse:collapse;margin-top:6px;font-size:14.5px}
+    .hours th,.hours td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);font-weight:400}
+    .hours th{color:var(--cream);font-weight:600}
+    .hours td{color:var(--muted);text-align:right}
+    .hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+    .faq{display:grid;gap:0;border-top:1px solid var(--line)}
+    details{border-bottom:1px solid var(--line);padding:18px 0}
+    summary{cursor:pointer;font-weight:600;font-size:16px;color:var(--cream);list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";color:var(--amber);font-size:20px;font-weight:400;line-height:1}
+    details[open] summary::after{content:"–"}
+    details p{color:var(--muted);font-size:14.5px;margin-top:10px;max-width:70ch}
+    .band{background:var(--cream);color:var(--brown);border-radius:16px;padding:clamp(28px,5vw,56px);display:grid;gap:18px;justify-items:start}
+    .band .eyebrow{color:#8A5A1E}
+    .band h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;max-width:22ch;font-weight:700}
+    .band p{color:#4B3A2C;max-width:54ch}
+    .band .btn{background:var(--brown);color:var(--cream)}
+    .band .btn:hover{background:#2A1B12}
+    .band .btn--line{background:transparent;color:var(--brown);border:1px solid rgba(27,18,12,.35)}
+    .band .btn--line:hover{background:rgba(27,18,12,.06)}
+    footer{border-top:1px solid var(--line);padding:34px 0 84px;font-size:13.5px;color:var(--muted)}
+    .foot{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+    .foot a{text-decoration:underline;text-underline-offset:3px;color:var(--amber)}
+    /* JSVita corner badge — transparent style */
+    .jv-demo-badge{position:fixed;left:14px;bottom:14px;z-index:80;display:flex;align-items:center;gap:8px;padding:7px 13px 7px 8px;border-radius:999px;background:rgba(10,10,10,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);color:#fff;font-family:"DM Sans",system-ui,sans-serif;font-size:11px;font-weight:600;line-height:1.2;text-decoration:none;box-shadow:0 10px 28px -12px rgba(0,0,0,.6);transition:background .25s,transform .25s}
+    .jv-demo-badge:hover{background:rgba(10,10,10,.68);transform:translateY(-2px);color:#fff}
+    .jv-demo-badge img{height:24px;width:auto;opacity:.9}
+    .jv-demo-badge small{display:block;font-size:9.5px;font-weight:400;opacity:.78;letter-spacing:.02em}
+    @media (max-width:720px){header.nav{flex-wrap:wrap}header.nav nav{display:none}nav ul{display:none}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Open daily · <b>7:30 am – 11 pm</b> · 12, 4th Cross, Indiranagar, Bengaluru</div>
+  <div class="wrap">
+    <header class="nav">
+      <a class="logo" href="#top" aria-label="Café ICO home"><i></i>Café ICO<small>Est. 2024</small></a>
+      <nav aria-label="Café menu">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--sm" href="#menu">Order ahead</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" style="padding-top:24px" aria-labelledby="cafe-title">
+        <div>
+          <p class="eyebrow">Café · Bakery · All-day breakfast · Bengaluru</p>
+          <h1 id="cafe-title">Slow mornings, <em>bold coffee.</em></h1>
+          <p>Small-batch roasts, fresh bakes and breakfast plates made from scratch every day. A calm corner in the middle of a loud city.</p>
+          <div class="actions">
+            <a class="btn" href="#menu">View the menu</a>
+            <a class="btn btn--line" href="#visit">Find us</a>
+          </div>
+          <p class="rating"><span>★★★★★</span> Loved by the neighbourhood for filter coffee and butter croissants</p>
+        </div>
+        <div class="hero-art">
+          <figure class="main"><img src="/demos/img/cafe-hero.jpg" alt="Warm interior of Café ICO with wooden tables and espresso counter" width="1280" height="691" fetchpriority="high" /></figure>
+          <figure class="small"><img src="/demos/img/cafe-latte.jpg" alt="Flat white with latte art beside a butter croissant" width="900" height="669" loading="lazy" /></figure>
+          <span class="chip">Roasted in-house · Baked daily</span>
+        </div>
+      </section>
+
+      <div class="strip" role="list" aria-label="Café highlights">
+        <div role="listitem"><i aria-hidden="true">☕</i><span><b>Roasted here</b>Small batches, every week</span></div>
+        <div role="listitem"><i aria-hidden="true">🥐</i><span><b>Baked this morning</b>Croissants, breads, cookies</span></div>
+        <div role="listitem"><i aria-hidden="true">⚡</i><span><b>Quick bites, quick service</b>Ready in minutes, eat in or take away</span></div>
+      </div>
+
+      <section id="menu" aria-labelledby="menu-title">
+        <div class="head">
+          <p class="eyebrow">The menu</p>
+          <h2 id="menu-title">What regulars order.</h2>
+          <p>Six favourites from the counter. A full menu is on the board inside — this is where most people start.</p>
+        </div>
+        <div class="menu">
+          <div class="item"><div><h3>Filter Coffee</h3><p>Traditional decoction, steamed milk, frothy and strong.</p></div><b>₹90</b></div>
+          <div class="item"><div><h3>Cardamom Latte <span class="tag">Popular</span></h3><p>Double espresso, house cardamom syrup, soft milk foam.</p></div><b>₹190</b></div>
+          <div class="item"><div><h3>Avocado Toast</h3><p>Sourdough, smashed avocado, chilli oil, toasted seeds.</p></div><b>₹260</b></div>
+          <div class="item"><div><h3>Butter Croissant</h3><p>Baked every morning in small batches, served warm.</p></div><b>₹140</b></div>
+          <div class="item"><div><h3>Masala Omelette Bowl <span class="tag">All-day</span></h3><p>Three-egg omelette, peppers, onion, cheddar, multigrain toast.</p></div><b>₹240</b></div>
+          <div class="item"><div><h3>Cold Brew</h3><p>Slow-steeped for 16 hours. Smooth, low-acid, served over ice.</p></div><b>₹210</b></div>
+        </div>
+      </section>
+
+      <section id="story" style="padding-top:8px" aria-labelledby="story-title">
+        <div class="split">
+          <figure class="photo"><img src="/demos/img/cafe-food.jpg" alt="Avocado toast, masala omelette and cold brew on a café table" width="900" height="669" loading="lazy" /></figure>
+          <div class="story">
+            <p class="eyebrow">Our story</p>
+            <h2 id="story-title">A café built around your pace.</h2>
+            <p>Café ICO started with one simple idea: a neighbourhood café should feel like your second living room — quick when you are in a hurry, slow when you are not.</p>
+            <p>We roast in small batches, bake before sunrise and cook every plate to order. No shortcuts, no reheated trays.</p>
+            <ul class="ticks">
+              <li>Beans roasted in-house so every cup tastes fresh</li>
+              <li>Croissants, banana bread and cookies baked every morning</li>
+              <li>Long tables, soft lighting and quiet corners for work or catch-ups</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit" style="padding-top:8px" aria-labelledby="visit-title">
+        <div class="visit">
+          <div>
+            <p class="eyebrow">Visit us</p>
+            <h2 id="visit-title">Find us on the corner. Follow the coffee smell.</h2>
+            <p>12, 4th Cross, Indiranagar, Bengaluru — open every day from 7:30 am to 11 pm. Walk in, or call ahead for large orders.</p>
+            <div class="actions">
+              <a class="btn" href="/#contact">Start a project with JSVita</a>
+              <a class="btn btn--line" href="/#demos">See more demos</a>
+            </div>
+          </div>
+          <div>
+            <table class="hours">
+              <caption class="eyebrow" style="text-align:left;padding-bottom:8px">Opening hours</caption>
+              <tbody>
+                <tr><th scope="row">Monday – Friday</th><td>7:30 am – 11:00 pm</td></tr>
+                <tr><th scope="row">Saturday</th><td>7:30 am – 11:30 pm</td></tr>
+                <tr><th scope="row">Sunday</th><td>8:00 am – 11:00 pm</td></tr>
+                <tr><th scope="row">Breakfast</th><td>All day</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" style="padding-top:8px" aria-labelledby="faq-title">
+        <div class="head">
+          <p class="eyebrow">Good to know</p>
+          <h2 id="faq-title">Questions before you walk in.</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Do you take table bookings?</summary>
+            <p>No bookings needed for smaller groups — walk in any time. For groups of six or more, call ahead an hour before so we can keep a table ready.</p>
+          </details>
+          <details>
+            <summary>Do you have vegetarian and vegan options?</summary>
+            <p>Yes. Half the menu is vegetarian, and most drinks can be made with oat or almond milk at no extra charge. Ask at the counter for today's vegan bake.</p>
+          </details>
+          <details>
+            <summary>Is there parking and Wi-Fi?</summary>
+            <p>Free Wi-Fi with a password at the counter, charge points at every table, and two-wheeler parking right outside. Car parking is available on the side street.</p>
+          </details>
+        </div>
+      </section>
+
+      <section style="padding-top:8px" aria-labelledby="cta-title">
+        <div class="band">
+          <p class="eyebrow">Like this website?</p>
+          <h2 id="cta-title">JSVita can build one like this for your café or brand.</h2>
+          <p>Bespoke websites from ₹2,999 — design, content, hosting and launch, with a first working demo within 48 hours.</p>
+          <div class="actions" style="margin-top:4px">
+            <a class="btn" href="/#contact">Start a project</a>
+            <a class="btn btn--line" href="/#pricing">See packages</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="foot">
+        <span>© 2026 Café ICO — a fictional demo website concept created by JSVita. Names, prices and details are placeholders.</span>
+        <span><a href="/#demos">All demos</a> · <a href="/">jsvita.in</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <a class="jv-demo-badge" href="/#contact" aria-label="Demo concept built by JSVita — start a project">
+    <img src="/jsvita-logo.svg" alt="" width="40" height="27" />
+    <span>Demo concept<small>Built by JSVita ↗</small></span>
+  </a>
+</body>
+</html>

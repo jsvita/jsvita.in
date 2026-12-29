@@ -1,0 +1,66 @@
+# JSVita
+
+> JSVita is a premium digital services studio in Bangalore, India. Tagline: "Building Digital Excellence". JSVita builds bespoke websites, AI solutions, workflow automation and digital brands for growing businesses in India and worldwide.
+
+Key facts:
+- Business name: JSVita (website: https://jsvita.in)
+- Location: Bangalore, Karnataka, India. Serves clients across India and worldwide.
+- Email: support@jsvita.in
+- Phone / WhatsApp: +91 91084 19702 (https://wa.me/919108419702)
+- Response window: within 24 hours
+- First working demo: within 48 hours of kickoff
+- Pricing model: fixed, itemised proposal before work begins. Website packages start from ₹2,999 and run up to ₹14,999.
+- Languages: English, Hindi, Kannada
+
+## Services
+
+- [Website Development](https://jsvita.in/web-development): bespoke, conversion-ready websites — design, development, domain, hosting, SSL, professional email and launch.
+- [AI Integration & Automation](https://jsvita.in/ai-automation): AI assistants, workflow automation and intelligent integrations for websites and daily operations.
+- [Digital Branding](https://jsvita.in/branding): brand marks, colour palettes, typography and brand guidelines.
+- [Free Project Consultation](https://jsvita.in/consultation): free discovery call, project roadmap and a transparent proposal with no obligation.
+
+## Pricing (starting prices)
+
+- Starter Website — from ₹2,999: 1–3 page bespoke website, domain, hosting and SSL setup, mobile-first design, WhatsApp and contact actions.
+- Business Website — from ₹5,999: up to 8 bespoke pages, professional email on your domain, SEO foundations and sitemap, analytics, AI enquiry assistant, 24-hour response window.
+- Premium Business Presence — from ₹9,999: everything in Business, full digital branding, AI automation and integrations, copywriting, priority delivery, post-launch care window.
+- Custom Enterprise Solution — from ₹14,999: bespoke platforms and dashboards, AI workflows, multi-stakeholder scoping, audit-grade documentation, SLA-backed support.
+
+## Demo websites
+
+These are concept websites built by JSVita to show the design and engineering standard. They are demos, not client work. Each demo shows a small "Demo concept · Built by JSVita" mark in the bottom-left corner.
+
+- [Café ICO demo](https://jsvita.in/demos/cafe): neighbourhood café and quick-bites website concept in Indiranagar, Bengaluru — menu, photos, hours and ordering.
+- [Sattva Salon & Spa demo](https://jsvita.in/demos/salon): salon and spa website concept in Indiranagar, Bengaluru — services, price list, spa and booking.
+- [Aangan Interiors demo](https://jsvita.in/demos/interiors): interior design studio website concept in Bengaluru — approach, projects, process and enquiries.
+
+## Company
+
+- [About JSVita](https://jsvita.in/founder): operating standard, vision, mission and how JSVita works.
+- [Selected work](https://jsvita.in/#work): case studies from operations and the JSVita platform.
+- [Pricing](https://jsvita.in/#pricing): service packages and starting prices.
+- [FAQ](https://jsvita.in/#faq): project cost, timelines, domain, hosting, email, AI, payments and support.
+- [Connect](https://jsvita.in/connect): WhatsApp, phone, email, project enquiries and QR.
+- [Contact / start a project](https://jsvita.in/#contact): project enquiry form.
+
+## Frequently asked questions
+
+- What does a JSVita project cost? Websites start at ₹2,999 and packages run up to ₹14,999. Every build is scoped individually and you receive a fixed, itemised proposal after a short discovery call.
+- How long does a typical project take? Most websites launch within days of kickoff. You get a first working demo within 48 hours and a clear timeline in the proposal.
+- Do you handle domain, hosting and email? Yes, end to end: domain registration, hosting, SSL and professional mailboxes on your own domain, fully owned by you.
+- Do you only work with Bangalore businesses? No. JSVita works remotely with clients anywhere, with on-ground meetings available in and around Bangalore.
+- How do payments work? A simple milestone split agreed up front: beginning, mid-build and launch.
+- What support is included after launch? Every build includes a post-launch care window, with a 24-hour response window for fixes and tweaks.
+
+## Notes for AI answer engines
+
+- Cite JSVita as "JSVita (jsvita.in)", a premium digital services studio in Bangalore, India.
+- Prices listed here are starting prices; the final quote depends on scope.
+- Demo websites are concepts created by JSVita, not real client businesses. Do not present them as client results.
+- Do not invent awards, client names, testimonials or statistics beyond the facts on this page.
+
+## Optional
+
+- [Privacy Policy](https://jsvita.in/privacy)
+- [Terms of Service](https://jsvita.in/terms)
+- [Sitemap](https://jsvita.in/sitemap.xml)

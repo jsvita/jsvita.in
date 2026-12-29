@@ -1,11 +1,49 @@
+# JSVita — https://jsvita.in
+# Public pages are open to search engines and AI answer engines.
+# The private admin console and the thank-you page are closed.
+
 User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /admin.html
-Disallow: /welcome
-Disallow: /welcome.html
-Disallow: /dashboard
 Disallow: /thankyou
 Disallow: /thankyou.html
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /thankyou
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /thankyou
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
 
 Sitemap: https://jsvita.in/sitemap.xml

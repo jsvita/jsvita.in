@@ -1,41 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jsvita.in/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jsvita.in/founder</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/web-development</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/ai-automation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/branding</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/consultation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/ad-creative-design</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/lead-generation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/meta-ads</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/about</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/case-jsvita-platform</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/case-krishnan-creative</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/case-arka-ads</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/case-patel-co</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/case-krishnan-interiors</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/case-arka-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/case-studies</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/web-solutions</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jsvita.in/business-websites</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://jsvita.in/startup-websites</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://jsvita.in/portfolio-websites</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://jsvita.in/landing-pages</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://jsvita.in/website-redesign</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://jsvita.in/website-maintenance</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://jsvita.in/ca-services</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jsvita.in/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://jsvita.in/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://jsvita.in/login</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://jsvita.in/jsvita/login</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://jsvita.in/reel</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://jsvita.in/finance</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jsvita.in/finance-taxation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/finance-gst</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/finance-accounting</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/finance-compliance</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/finance-setup</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jsvita.in/finance-audit</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jsvita.in/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://jsvita.in/web-development</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://jsvita.in/ai-automation</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://jsvita.in/branding</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://jsvita.in/consultation</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jsvita.in/connect</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsvita.in/founder</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsvita.in/demos/cafe</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsvita.in/demos/salon</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsvita.in/demos/interiors</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsvita.in/privacy</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://jsvita.in/terms</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

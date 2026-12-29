@@ -1,152 +1,123 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-    <script src="/jv-guard.js" data-jv-owner="1"></script>
-  <link rel="icon" type="image/svg+xml" href="/jsvita-logo.svg" />
-  <link rel="alternate icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="theme-color" content="#050505" />
   <meta name="description" content="JSVita admin console — private." />
   <title>Admin Console — JSVita</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://jsvita.in/admin" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/assets/jsvita-system.css" />
+  <script>if(/\.html$/.test(location.pathname))location.replace(location.pathname.replace(/\.html$/,"")+location.search+location.hash);</script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <style>
-    :root { --bg:#050505; --bg2:#0B0B0B; --gold:#D4AF37; --prem:#F7D774; --deep:#b8860b;
-      --cream:#fff; --muted:#B8B8B8; --border:rgba(212,175,55,.25); --ease:cubic-bezier(.4,0,.2,1); }
-    * { margin:0; padding:0; box-sizing:border-box; }
-    html,body { min-height:100%; }
-    body { background:
-      radial-gradient(800px 520px at 80% -5%, rgba(212,175,55,.10), transparent 60%),
-      radial-gradient(620px 460px at 0% 100%, rgba(184,134,11,.08), transparent 55%),
-      linear-gradient(180deg,#050505,#0B0B0B 55%,#050505);
-      color:var(--cream); font-family:'DM Sans',system-ui,sans-serif; }
-    ::selection { background:rgba(212,175,55,.35); }
-    ::-webkit-scrollbar { width:10px; } ::-webkit-scrollbar-track { background:#050505; }
-    ::-webkit-scrollbar-thumb { background:linear-gradient(180deg,rgba(212,175,55,.5),rgba(184,134,11,.3)); border-radius:8px; }
-
-    header { display:flex; justify-content:space-between; align-items:center;
-      padding:18px 28px; border-bottom:1px solid var(--border); position:sticky; top:0; z-index:5;
-      background:rgba(5,5,5,.6); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px); }
-    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--cream); }
-    .mono { width:38px; height:38px; border-radius:10px; background:linear-gradient(135deg,var(--prem),var(--gold) 45%,var(--deep));
-      display:grid; place-items:center; font-family:'JetBrains Mono',monospace; font-weight:700; font-size:14px; color:#1a1206;
-      box-shadow:0 8px 26px rgba(212,175,55,.35); }
-    .bname { font-family:'Playfair Display',serif; font-weight:700; font-size:20px; }
-    .bsub { font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.25em; color:var(--muted); }
-    .pill { font-size:12.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border);
-      padding:8px 16px; border-radius:999px; transition:.25s var(--ease); background:rgba(212,175,55,.06); }
-    .pill:hover { color:var(--prem); border-color:var(--gold); transform:translateY(-1px); }
-
-    main { max-width:1100px; margin:0 auto; padding:40px 20px 70px; }
-    .gate { text-align:center; padding:90px 20px; }
-    .gate .mono { width:74px; height:74px; border-radius:20px; font-size:26px; margin:0 auto 20px; animation:rise .8s var(--ease) both; }
-    .gate h1 { font-family:'Playfair Display',serif; font-size:30px; }
-    .gate p { color:var(--muted); margin-top:10px; }
-    .gate .msg { margin-top:16px; color:#F87171; font-size:14px; min-height:20px; }
-
-    h1.h, h2.h { font-family:'Playfair Display',serif; font-size:32px; }
-    .sub { color:var(--muted); margin-top:6px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:18px; margin-top:34px; }
-    .card { border-radius:20px; padding:26px 24px; position:relative; overflow:hidden;
-      background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
-      -webkit-backdrop-filter:blur(14px) saturate(130%); backdrop-filter:blur(14px) saturate(130%);
-      border:1px solid var(--border);
-      box-shadow:0 24px 60px -28px rgba(0,0,0,.85), inset 0 1px 0 rgba(247,215,116,.08);
-      transition:transform .45s var(--ease), border-color .45s, box-shadow .45s;
-      animation:rise .7s var(--ease) both; }
-    .card:nth-child(2){animation-delay:.08s} .card:nth-child(3){animation-delay:.16s} .card:nth-child(4){animation-delay:.24s}
-    .card:hover { transform:translateY(-5px); border-color:rgba(212,175,55,.55);
-      box-shadow:0 30px 70px -26px rgba(0,0,0,.9), 0 0 44px -14px rgba(212,175,55,.4), inset 0 1px 0 rgba(247,215,116,.14); }
-    .card .k { font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--prem); }
-    .card .v { font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin-top:8px; }
-    .card .s { color:var(--muted); font-size:13px; margin-top:6px; }
-    .launch { display:flex; align-items:center; gap:14px; text-decoration:none; color:var(--cream); }
-    .launch .ic { width:46px; height:46px; border-radius:13px; flex:0 0 auto; display:grid; place-items:center;
-      background:rgba(212,175,55,.1); border:1px solid var(--border); color:var(--prem); transition:.3s var(--ease); }
-    .card:hover .ic { background:rgba(212,175,55,.18); transform:scale(1.06); }
-    .launch b { font-size:15px; }
-    .launch span { display:block; color:var(--muted); font-size:12.5px; margin-top:3px; }
-    .row { display:flex; gap:14px; flex-wrap:wrap; margin-top:14px; }
-    .tag { font-family:'JetBrains Mono',monospace; font-size:11px; padding:7px 14px; border-radius:999px;
-      border:1px solid var(--border); color:var(--muted); background:rgba(212,175,55,.05); }
-    .tag.ok { color:#4ADE80; border-color:rgba(74,222,128,.35); background:rgba(74,222,128,.08); }
-    footer { text-align:center; padding:22px; color:var(--muted); font-family:'JetBrains Mono',monospace; font-size:11px;
-      border-top:1px solid var(--border); position:relative; }
-    footer::before { content:""; position:absolute; top:0; left:25%; right:25%; height:1px;
-      background:linear-gradient(90deg,transparent,rgba(247,215,116,.5),transparent); }
-    @keyframes rise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
-    @media (prefers-reduced-motion:reduce){ .card,.gate .mono{animation:none} .card,.pill,.launch .ic{transition:none} }
+    .admin-top{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--jv-line)}
+    .admin-top__inner{max-width:var(--jv-container);margin-inline:auto;padding:14px var(--jv-gutter);display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .admin-tag{font-family:var(--jv-font-mono);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--jv-gold);border:1px solid var(--jv-line-gold);border-radius:99px;padding:6px 12px}
+    .admin-main{max-width:var(--jv-container);margin-inline:auto;padding:clamp(36px,6vw,72px) var(--jv-gutter) 80px}
+    .gate{display:grid;justify-items:center;text-align:center;gap:14px;padding:clamp(48px,10vw,120px) 16px}
+    .gate__mark{width:76px;height:76px;margin-bottom:6px;filter:drop-shadow(0 12px 32px rgba(212,175,55,.35))}
+    .gate h1{font-size:clamp(1.8rem,4vw,2.5rem)}
+    .gate p{color:var(--jv-text-2);max-width:46ch}
+    .gate__msg{min-height:22px;font-size:13.5px;color:var(--jv-text-2)}
+    .gate__spinner{width:22px;height:22px;border:2px solid rgba(212,175,55,.25);border-top-color:var(--jv-gold);border-radius:50%;animation:jvSpin .8s linear infinite}
+    @keyframes jvSpin{to{transform:rotate(360deg)}}
+    .admin-head{display:grid;gap:10px;margin-bottom:28px}
+    .admin-head h1{font-size:clamp(1.9rem,4vw,2.7rem)}
+    .admin-head p{color:var(--jv-text-2)}
+    .admin-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+    .admin-chip{display:inline-flex;align-items:center;gap:8px;font-family:var(--jv-font-mono);font-size:10.5px;letter-spacing:.08em;padding:8px 12px;border:1px solid var(--jv-line);border-radius:var(--jv-radius);color:var(--jv-text-2)}
+    .admin-chip.ok{color:var(--jv-success);border-color:rgba(126,217,160,.3);background:rgba(126,217,160,.06)}
+    .admin-chip.ok::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--jv-success)}
+    .admin-section{margin-top:clamp(28px,4vw,44px)}
+    .admin-section h2{font-family:var(--jv-font-mono);font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--jv-text-3);margin-bottom:14px}
+    .admin-list{display:grid;gap:1px;background:var(--jv-line);border:1px solid var(--jv-line);border-radius:var(--jv-radius-lg);overflow:hidden}
+    @media (min-width:760px){.admin-list{grid-template-columns:1fr 1fr}}
+    .admin-row{display:flex;align-items:center;gap:16px;background:var(--jv-surface);padding:20px 22px;color:var(--jv-text);text-decoration:none;transition:background .25s ease}
+    .admin-row:hover{background:var(--jv-surface-2);color:var(--jv-text)}
+    .admin-row__ic{width:42px;height:42px;flex:0 0 auto;display:grid;place-items:center;border:1px solid var(--jv-line);border-radius:var(--jv-radius);color:var(--jv-gold)}
+    .admin-row__ic svg{width:19px;height:19px}
+    .admin-row:hover .admin-row__ic{border-color:var(--jv-line-gold)}
+    .admin-row b{display:block;font-size:15px;font-weight:600}
+    .admin-row span span{display:block;margin-top:3px;color:var(--jv-text-2);font-size:13px}
+    .admin-row__arrow{margin-left:auto;color:var(--jv-text-3)}
+    .admin-facts{display:grid;gap:1px;background:var(--jv-line);border:1px solid var(--jv-line);border-radius:var(--jv-radius-lg);overflow:hidden;margin-top:14px}
+    @media (min-width:760px){.admin-facts{grid-template-columns:repeat(3,1fr)}}
+    .admin-fact{background:var(--jv-surface);padding:22px}
+    .admin-fact .k{font-family:var(--jv-font-mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--jv-gold)}
+    .admin-fact .v{font-family:var(--jv-font-display);font-size:1.3rem;font-weight:700;margin-top:10px}
+    .admin-fact .s{color:var(--jv-text-2);font-size:13px;line-height:1.6;margin-top:8px}
+    @media (prefers-reduced-motion:reduce){.gate__spinner{animation:none}}
   </style>
-  <link rel="canonical" href="https://jsvita.in/admin" />
-  <script>if(/\.html$/.test(location.pathname))location.replace(location.pathname.replace(/\.html$/,"")+location.search+location.hash);</script>
-
-  <style data-pg="textfree">
-    .brand .bname, .brand br { display: none !important; }
-    .brand .jv-logo { width: 44px; height: 44px; }
-    .gate .jv-logo { width: 84px; height: 84px; animation: jvGateFloat 2.6s ease-in-out infinite; filter: drop-shadow(0 8px 24px rgba(212,175,55,.5)); }
-    @keyframes jvGateFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-    @media (prefers-reduced-motion: reduce) { .gate .jv-logo { animation: none; } }
-  </style>
-  <script src="/jv-logo.js"></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="/"><svg class="jv-logo" width="44" height="44" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g transform="translate(120,120)"><polygon points="0,-105 91,-52 91,52 0,105 -91,52 -91,-52" fill="#0A0A0C" stroke="url(#jvOffGrad)" stroke-width="4"/><polygon points="0,-95 83,-46 83,46 0,95 -83,46 -83,-46" fill="none" stroke="url(#jvOffGrad)" stroke-width="1.4" opacity="0.55"/><path d="M -15,-45 L -15,25 C -15,45 0,55 25,45 C 40,38 48,22 48,22" fill="none" stroke="url(#jvOffGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 28,-38 C 15,-48 -15,-42 -22,-25 C -28,-10 18,-2 12,20 C 6,38 -22,42 -35,30" fill="none" stroke="url(#jvOffGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M -50,-20 L 0,65 L 50,-20" fill="none" stroke="url(#jvOffLin)" stroke-width="3" opacity="0.4"/></g></svg>
-      <span><span class="bsub">ADMIN</span></span></a>
-    <a class="pill" href="/">← Back to site</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="jvGold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF"/><stop offset=".25" stop-color="#F7D774"/><stop offset=".6" stop-color="#D4AF37"/><stop offset=".85" stop-color="#E5C158"/><stop offset="1" stop-color="#FFF6D8"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header class="admin-top">
+    <div class="admin-top__inner">
+      <a class="jv-brand" href="/" aria-label="JSVita — home"><img class="jv-brand__logo" src="/jsvita-logo.svg" alt="JSVita.in" width="83" height="56" /></a>
+      <span class="admin-tag">Admin Console</span>
+      <a class="jv-btn jv-btn--ghost jv-btn--sm" href="/">← Back to site</a>
+    </div>
   </header>
 
-  <main>
+  <main class="admin-main" id="main">
     <div class="gate" id="gate">
-      <svg class="jv-logo" width="84" height="84" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g transform="translate(120,120)"><polygon points="0,-105 91,-52 91,52 0,105 -91,52 -91,-52" fill="#0A0A0C" stroke="url(#jvOffGrad)" stroke-width="4"/><polygon points="0,-95 83,-46 83,46 0,95 -83,46 -83,-46" fill="none" stroke="url(#jvOffGrad)" stroke-width="1.4" opacity="0.55"/><path d="M -15,-45 L -15,25 C -15,45 0,55 25,45 C 40,38 48,22 48,22" fill="none" stroke="url(#jvOffGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 28,-38 C 15,-48 -15,-42 -22,-25 C -28,-10 18,-2 12,20 C 6,38 -22,42 -35,30" fill="none" stroke="url(#jvOffGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M -50,-20 L 0,65 L 50,-20" fill="none" stroke="url(#jvOffLin)" stroke-width="3" opacity="0.4"/></g></svg>
+      <img class="gate__mark" src="/favicon.svg" alt="" width="76" height="76" aria-hidden="true" />
       <h1>Admin Console</h1>
       <p>Verifying your access…</p>
-      <div class="msg" id="gateMsg" role="status" aria-live="polite" aria-atomic="true"></div>
+      <span class="gate__spinner" aria-hidden="true"></span>
+      <div class="gate__msg" id="gateMsg" role="status" aria-live="polite" aria-atomic="true"></div>
     </div>
 
     <div id="panel" style="display:none">
-      <h2 class="h">Console</h2>
-      <p class="sub">Private area — jsvita.in operations.</p>
-      <div class="row" id="meta"></div>
-
-      <div class="grid">
-        <a class="card launch" href="/admin-crm">
-          <span class="ic">◈</span>
-          <span><b>CRM — Leads &amp; Operations</b><span>Dashboard · Leads · Projects · Payments · Bookings</span></span>
-        </a>
-        <a class="card launch" href="/#contact">
-          <span class="ic">✉️</span>
-          <span><b>Contact inbox</b><span>Notifications land at admin@jsvita.in</span></span>
-        </a>
-        <a class="card launch" href="https://console.firebase.google.com/project/jsvita-login/authentication/users" target="_blank" rel="noopener">
-          <span class="ic">👥</span>
-          <span><b>Members</b><span>Manage accounts in Firebase Auth</span></span>
-        </a>
-        <a class="card" style="opacity:.45;pointer-events:none" aria-disabled="true">
-          <span class="ic">📄</span>
-          <span><b>CV Viewer</b><span>Retired in Phase 1.1 — legacy CV pages removed</span></span>
-        </a>
-        <a class="card launch" href="https://github.com/Shridharjohn/jsvita.in" target="_blank" rel="noopener">
-          <span class="ic">🚀</span>
-          <span><b>Deployments</b><span>GitHub repo & Pages builds</span></span>
-        </a>
+      <div class="admin-head">
+        <p class="jv-eyebrow">Private area</p>
+        <h1>Console</h1>
+        <p>jsvita.in operations — signed-in owner only.</p>
+        <div class="admin-meta" id="meta"></div>
       </div>
 
-      <div class="grid">
-        <div class="card"><div class="k">Site</div><div class="v">jsvita.in</div><div class="s">GitHub Pages · HTTPS enforced</div></div>
-        <div class="card"><div class="k">Auth domain</div><div class="v" style="font-size:20px">auth.jsvita.in</div><div class="s">Firebase Auth · jsvita-login</div></div>
-        <div class="card"><div class="k">Notifications</div><div class="v" style="font-size:20px">Firebase + contact</div><div class="s">Authentication events use Firebase; contact delivery requires a protected endpoint.</div></div>
-      </div>
+      <section class="admin-section" aria-labelledby="admin-actions-title">
+        <h2 id="admin-actions-title">Operations</h2>
+        <div class="admin-list">
+          <a class="admin-row" href="/#contact">
+            <span class="admin-row__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+            <span><b>Contact inbox</b><span>Notifications land at admin@jsvita.in</span></span>
+            <span class="admin-row__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="admin-section" aria-labelledby="admin-status-title">
+        <h2 id="admin-status-title">System status</h2>
+        <div class="admin-facts">
+          <div class="admin-fact"><div class="k">Site</div><div class="v">jsvita.in</div><div class="s">GitHub Pages · HTTPS enforced</div></div>
+          <div class="admin-fact"><div class="k">Auth domain</div><div class="v">auth.jsvita.in</div><div class="s">Firebase Auth · jsvita-login</div></div>
+          <div class="admin-fact"><div class="k">Notifications</div><div class="v">Firebase + contact</div><div class="s">Authentication events use Firebase; contact delivery requires a protected endpoint.</div></div>
+        </div>
+      </section>
     </div>
   </main>
 
-  <footer>© 2026 Shridhar John · Admin Console</footer>
+  <footer class="jv-footer">
+    <div class="jv-container">
+      <div class="jv-footer__bottom" style="border-top:0">
+        <span>© 2026 JSVita · Admin Console</span>
+        <div class="jv-footer__legal"><a href="/">jsvita.in</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+      </div>
+    </div>
+  </footer>
 
   <script>
     firebase.initializeApp({ apiKey:"AIzaSyAoEGzAL-WkAGttLArl_PpffJYbOYwc5yE", authDomain:"auth.jsvita.in",
@@ -157,14 +128,14 @@
       if (u && (u.email || "").toLowerCase() === OWNER) {
         document.getElementById("gate").style.display = "none";
         document.getElementById("panel").style.display = "block";
-        const tag = '<span class="tag ok">● Signed in as ' + u.email + "</span>" +
-          '<span class="tag">Session: ' + new Date().toLocaleString("en-IN") + "</span>";
+        const tag = '<span class="admin-chip ok">Signed in as ' + u.email + "</span>" +
+          '<span class="admin-chip">Session: ' + new Date().toLocaleString("en-IN") + "</span>";
         document.getElementById("meta").innerHTML = tag;
       } else {
         document.getElementById("gateMsg").textContent = u ? "This account does not have admin access." : "Not signed in.";
-        setTimeout(function () { location.href = "/login.html"; }, 1200);
+        setTimeout(function () { location.href = "/"; }, 1800);
       }
     });
   </script>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="jvOffGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F3E5AB"/><stop offset="35%" stop-color="#D4AF37"/><stop offset="70%" stop-color="#AA771C"/><stop offset="100%" stop-color="#F3E5AB"/></linearGradient><linearGradient id="jvOffLin" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C5A059"/><stop offset="50%" stop-color="#FDF0CD"/><stop offset="100%" stop-color="#C5A059"/></linearGradient></defs></svg></body>
+</body>
 </html>
