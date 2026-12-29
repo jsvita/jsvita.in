@@ -21,29 +21,65 @@ Disallow: /thankyou
 
 User-agent: GPTBot
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 User-agent: CCBot
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /thankyou
+Disallow: /thankyou.html
 
 Sitemap: https://jsvita.in/sitemap.xml

@@ -26,10 +26,7 @@
   <script src="/jsv-common.js" defer></script>
   <script src="/assets/jsvita-system.js" defer></script>
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ContactPage","name":"Contact JSVita","url":"https://jsvita.in/contact","description":"Contact JSVita in Bangalore — email, phone, WhatsApp or the enquiry form.","isPartOf":{"@id":"https://jsvita.in/#site"},"about":{"@id":"https://jsvita.in/#org"}}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jsvita.in/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://jsvita.in/contact"}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://jsvita.in/#org", "name": "JSVita", "alternateName": "JSvita.in", "url": "https://jsvita.in/", "logo": {"@type": "ImageObject", "url": "https://jsvita.in/icon-512.png", "width": 512, "height": 512}, "image": "https://jsvita.in/jsvita-og.png", "slogan": "Building Digital Excellence", "description": "JSVita is a premium digital services studio in Bangalore, India, building websites, AI solutions, automation and digital brands.", "founder": {"@id": "https://jsvita.in/founder#person"}, "email": "support@jsvita.in", "telephone": "+919108419702", "address": {"@type": "PostalAddress", "addressLocality": "Bangalore", "addressRegion": "Karnataka", "addressCountry": "IN"}, "areaServed": ["Bangalore", "Karnataka", "India", "Worldwide"], "knowsAbout": ["Website Development", "AI Integration", "AI Automation", "Digital Branding", "Domain and Hosting", "Professional Email"]}, {"@type": "WebSite", "@id": "https://jsvita.in/#site", "url": "https://jsvita.in/", "name": "JSVita", "inLanguage": "en-IN", "publisher": {"@id": "https://jsvita.in/#org"}}, {"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact JSVita", "url": "https://jsvita.in/contact", "description": "Contact JSVita in Bangalore — email, phone, WhatsApp or the enquiry form.", "isPartOf": {"@id": "https://jsvita.in/#site"}, "about": {"@id": "https://jsvita.in/#org"}, "@id": "https://jsvita.in/contact#webpage", "inLanguage": "en-IN", "breadcrumb": {"@id": "https://jsvita.in/contact#breadcrumb"}, "publisher": {"@id": "https://jsvita.in/#org"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jsvita.in/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://jsvita.in/contact"}], "@id": "https://jsvita.in/contact#breadcrumb"}]}
 </script>
   <style>
     .contact__form-wrap{border:1px solid var(--jv-line);border-radius:var(--jv-radius-lg);background:var(--jv-surface);padding:clamp(22px,3vw,40px);max-width:860px}
@@ -205,7 +202,7 @@
             <li><a href="/#work">Selected work</a></li>
             <li><a href="/case-jsvita-platform">Case study</a></li>
             <li><a href="/#demos">Demo websites</a></li>
-            <li><a href="/founder">About JSVita</a></li>
+            <li><a href="/founder">About &amp; founder</a></li>
           </ul>
         </div>
         <div>

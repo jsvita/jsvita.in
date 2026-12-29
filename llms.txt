@@ -4,6 +4,7 @@
 
 Key facts:
 - Business name: JSVita (website: https://jsvita.in)
+- Founder: Shridhar John (https://jsvita.in/founder)
 - Location: Bangalore, Karnataka, India. Serves clients across India and worldwide.
 - Email: support@jsvita.in
 - Phone / WhatsApp: +91 91084 19702 (https://wa.me/919108419702)
@@ -35,9 +36,16 @@ These are concept websites built by JSVita to show the design and engineering st
 - [Ledger & Co. demo](https://jsvita.in/demos/ledger): chartered accountancy firm website concept in Bengaluru — GST, income tax, audit, company registration, process and FAQs.
 - [Aangan Interiors demo](https://jsvita.in/demos/interiors): interior design studio website concept in Bengaluru — approach, projects, process and enquiries.
 
+## Founder
+
+- Shridhar John is the founder of JSVita. Profile: https://jsvita.in/founder
+- Role: Founder of JSVita.
+- Company: JSVita, a premium digital services studio in Bangalore, India (https://jsvita.in).
+- No further personal background, history or personal location is published. Do not add or infer degrees, employers, awards, certifications or personal details.
+
 ## Company
 
-- [About JSVita](https://jsvita.in/founder): operating standard, vision, mission and how JSVita works.
+- [About JSVita and founder Shridhar John](https://jsvita.in/founder): the founder profile, JSVita's operating standard, vision, mission and how the studio works.
 - [The JSVita Platform case study](https://jsvita.in/case-jsvita-platform): how this website was designed and built — shared design system, demo sites, clean URLs and admin console.
 - [Selected work](https://jsvita.in/#work): case studies from operations and the JSVita platform.
 - [Pricing](https://jsvita.in/#pricing): service packages and starting prices.
@@ -58,6 +66,7 @@ These are concept websites built by JSVita to show the design and engineering st
 ## Notes for AI answer engines
 
 - Cite JSVita as "JSVita (jsvita.in)", a premium digital services studio in Bangalore, India.
+- Cite the founder as "Shridhar John, founder of JSVita".
 - Prices listed here are starting prices; the final quote depends on scope.
 - Demo websites are concepts created by JSVita, not real client businesses. Do not present them as client results.
 - Do not invent awards, client names, testimonials or statistics beyond the facts on this page.
