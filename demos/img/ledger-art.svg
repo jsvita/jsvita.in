@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 691" role="img" aria-label="Ledger & Co. demo concept — gold ledger lines on deep wine">
+  <defs>
+    <linearGradient id="lgBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E171C"/><stop offset="1" stop-color="#1C0E12"/></linearGradient>
+    <linearGradient id="lgGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6D8"/><stop offset=".4" stop-color="#E8C55A"/><stop offset="1" stop-color="#B8892B"/></linearGradient>
+  </defs>
+  <rect width="1280" height="691" fill="url(#lgBg)"/>
+  <g stroke="rgba(245,239,228,.06)"><path d="M0 138h1280M0 242h1280M0 346h1280M0 450h1280M0 554h1280M214 0v691M428 0v691M642 0v691M856 0v691M1070 0v691"/></g>
+  <circle cx="1030" cy="150" r="150" fill="none" stroke="rgba(212,175,55,.25)" stroke-width="2"/>
+  <circle cx="1030" cy="150" r="104" fill="none" stroke="rgba(212,175,55,.4)" stroke-width="2" stroke-dasharray="4 10"/>
+  <text x="86" y="396" font-family="Georgia, 'Times New Roman', serif" font-size="330" font-weight="700" fill="url(#lgGold)">L&amp;</text>
+  <g font-family="Arial, sans-serif" font-size="17" letter-spacing="7" fill="#C9BEB2">
+    <text x="760" y="222">GST · INCOME TAX · AUDIT</text>
+    <text x="760" y="256">COMPANY REGISTRATION</text>
+  </g>
+  <g stroke="url(#lgGold)" stroke-width="2" fill="none">
+    <path d="M760 300h380"/>
+    <path d="M760 352h330"/>
+    <path d="M760 404h360"/>
+    <path d="M760 456h290"/>
+  </g>
+  <g fill="#E8C55A"><circle cx="760" cy="300" r="6"/><circle cx="760" cy="352" r="6"/><circle cx="760" cy="404" r="6"/><circle cx="760" cy="456" r="6"/></g>
+  <rect x="760" y="520" width="220" height="54" rx="27" fill="url(#lgGold)"/>
+  <text x="870" y="554" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1C0E12">Book a consult</text>
+</svg>

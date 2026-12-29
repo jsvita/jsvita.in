@@ -17,6 +17,7 @@ Key facts:
 - [Website Development](https://jsvita.in/web-development): bespoke, conversion-ready websites — design, development, domain, hosting, SSL, professional email and launch.
 - [AI Integration & Automation](https://jsvita.in/ai-automation): AI assistants, workflow automation and intelligent integrations for websites and daily operations.
 - [Digital Branding](https://jsvita.in/branding): brand marks, colour palettes, typography and brand guidelines.
+- [CA Services](https://jsvita.in/ca-services): company and LLP registration, GST, income tax, audit and compliance — handled by Chartered Accountant CA Mahalakshmi through JSVita's professional network. The introduction is free for active clients; CA fees are billed separately by the CA.
 - [Free Project Consultation](https://jsvita.in/consultation): free discovery call, project roadmap and a transparent proposal with no obligation.
 
 ## Pricing (starting prices)
@@ -31,17 +32,19 @@ Key facts:
 These are concept websites built by JSVita to show the design and engineering standard. They are demos, not client work. Each demo shows a small "Demo concept · Built by JSVita" mark in the bottom-left corner.
 
 - [Café ICO demo](https://jsvita.in/demos/cafe): neighbourhood café and quick-bites website concept in Indiranagar, Bengaluru — menu, photos, hours and ordering.
-- [Sattva Salon & Spa demo](https://jsvita.in/demos/salon): salon and spa website concept in Indiranagar, Bengaluru — services, price list, spa and booking.
+- [Ledger & Co. demo](https://jsvita.in/demos/ledger): chartered accountancy firm website concept in Bengaluru — GST, income tax, audit, company registration, process and FAQs.
 - [Aangan Interiors demo](https://jsvita.in/demos/interiors): interior design studio website concept in Bengaluru — approach, projects, process and enquiries.
 
 ## Company
 
 - [About JSVita](https://jsvita.in/founder): operating standard, vision, mission and how JSVita works.
+- [The JSVita Platform case study](https://jsvita.in/case-jsvita-platform): how this website was designed and built — shared design system, demo sites, clean URLs and admin console.
 - [Selected work](https://jsvita.in/#work): case studies from operations and the JSVita platform.
 - [Pricing](https://jsvita.in/#pricing): service packages and starting prices.
 - [FAQ](https://jsvita.in/#faq): project cost, timelines, domain, hosting, email, AI, payments and support.
 - [Connect](https://jsvita.in/connect): WhatsApp, phone, email, project enquiries and QR.
-- [Contact / start a project](https://jsvita.in/#contact): project enquiry form.
+- [Contact](https://jsvita.in/contact): email, phone, WhatsApp and the project enquiry form.
+- [Start a project](https://jsvita.in/#contact): project enquiry form on the home page.
 
 ## Frequently asked questions
 
