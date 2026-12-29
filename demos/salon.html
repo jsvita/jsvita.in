@@ -104,7 +104,10 @@
     .jv-demo-badge:hover{background:rgba(10,10,10,.68);transform:translateY(-2px);color:#fff}
     .jv-demo-badge img{height:24px;width:auto;opacity:.9}
     .jv-demo-badge small{display:block;font-size:9.5px;font-weight:400;opacity:.78;letter-spacing:.02em}
-    @media (max-width:680px){header.nav{flex-wrap:wrap}nav{display:none}}
+    .navtoggle{display:none;align-items:center;justify-content:center;background:transparent;color:var(--brass);border:1px solid rgba(201,168,106,.5);padding:10px 14px;font:inherit;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+    .navtoggle:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+    @media (max-width:680px){header.nav{flex-wrap:wrap}header.nav nav{display:none;flex:0 0 100%;order:3;border-top:1px solid var(--line);margin-top:14px;padding-top:4px}header.nav nav.open{display:block}nav ul{display:flex;flex-direction:column;gap:0}nav ul li a{display:block;padding:12px 2px;font-size:12.5px;letter-spacing:.2em;border-bottom:1px solid var(--line)}nav ul li:last-child a{border-bottom:0}.navtoggle{display:inline-flex}}
+    @media (max-width:380px){header.nav > .btn{display:none}}
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
   </style>
 </head>
@@ -113,7 +116,7 @@
   <div class="wrap">
     <header class="nav">
       <a class="logo" href="#top" aria-label="Sattva Salon and Spa home"><b>Sattva</b><small>Salon &amp; Spa</small></a>
-      <nav aria-label="Salon menu">
+      <nav id="demo-nav" aria-label="Salon menu">
         <ul>
           <li><a href="#services">Services</a></li>
           <li><a href="#spa">Spa</a></li>
@@ -122,6 +125,7 @@
         </ul>
       </nav>
       <a class="btn btn--sm" href="#services">See services</a>
+      <button class="navtoggle" type="button" aria-expanded="false" aria-controls="demo-nav">Menu</button>
     </header>
 
     <main id="top">
@@ -228,5 +232,15 @@
     <img src="/jsvita-logo.svg" alt="" width="40" height="27" />
     <span>Demo concept<small>Built by JSVita ↗</small></span>
   </a>
+  <script>
+    (function(){
+      var btn=document.querySelector('.navtoggle'),nav=document.getElementById('demo-nav');
+      if(!btn||!nav)return;
+      function set(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Close':'Menu';}
+      btn.addEventListener('click',function(){set(!nav.classList.contains('open'));});
+      nav.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+    })();
+  </script>
 </body>
 </html>

@@ -116,7 +116,10 @@
     .jv-demo-badge:hover{background:rgba(10,10,10,.68);transform:translateY(-2px);color:#fff}
     .jv-demo-badge img{height:24px;width:auto;opacity:.9}
     .jv-demo-badge small{display:block;font-size:9.5px;font-weight:400;opacity:.78;letter-spacing:.02em}
-    @media (max-width:720px){header.nav{flex-wrap:wrap}header.nav nav{display:none}nav ul{display:none}}
+    .navtoggle{display:none;align-items:center;justify-content:center;background:transparent;color:var(--cream);border:1px solid rgba(245,230,211,.35);border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+    .navtoggle:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+    @media (max-width:720px){header.nav{flex-wrap:wrap}header.nav nav{display:none;flex:0 0 100%;order:3;border-top:1px solid var(--line);margin-top:12px;padding-top:6px}header.nav nav.open{display:block}nav ul{display:flex;flex-direction:column;gap:0}nav ul li a{display:block;padding:11px 2px;font-size:15px;border-bottom:1px solid var(--line)}nav ul li:last-child a{border-bottom:0}.navtoggle{display:inline-flex}}
+    @media (max-width:380px){header.nav > .btn{display:none}}
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
   </style>
 </head>
@@ -125,7 +128,7 @@
   <div class="wrap">
     <header class="nav">
       <a class="logo" href="#top" aria-label="Café ICO home"><i></i>Café ICO<small>Est. 2024</small></a>
-      <nav aria-label="Café menu">
+      <nav id="demo-nav" aria-label="Café menu">
         <ul>
           <li><a href="#menu">Menu</a></li>
           <li><a href="#story">Our story</a></li>
@@ -134,6 +137,7 @@
         </ul>
       </nav>
       <a class="btn btn--sm" href="#menu">Order ahead</a>
+      <button class="navtoggle" type="button" aria-expanded="false" aria-controls="demo-nav">Menu</button>
     </header>
 
     <main id="top">
@@ -265,5 +269,15 @@
     <img src="/jsvita-logo.svg" alt="" width="40" height="27" />
     <span>Demo concept<small>Built by JSVita ↗</small></span>
   </a>
+  <script>
+    (function(){
+      var btn=document.querySelector('.navtoggle'),nav=document.getElementById('demo-nav');
+      if(!btn||!nav)return;
+      function set(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'Close':'Menu';}
+      btn.addEventListener('click',function(){set(!nav.classList.contains('open'));});
+      nav.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+    })();
+  </script>
 </body>
 </html>
