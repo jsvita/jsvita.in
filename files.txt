@@ -35,6 +35,7 @@ founder.html
 icon-512.png
 index.html
 jsv-common.js
+jsvita-logo-light.svg
 jsvita-logo.svg
 jsvita-mark.svg
 jsvita-og.png
