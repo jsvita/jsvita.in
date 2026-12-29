@@ -19,8 +19,9 @@ jobs:
         run: |
           set -euo pipefail
           BASE="https://site-33f421670a9247609ae254c754fec65b.freebuff.page"
-          curl -fsSL --max-time 60 --retry 3 "$BASE/files.txt" -o /tmp/files.txt
-          curl -fsSL --max-time 60 --retry 3 "$BASE/redirects.txt" -o /tmp/redirects.txt
+          MIRROR="$(date +%s)"
+          curl -fsSL --max-time 60 --retry 3 "$BASE/files.txt?mirror=$MIRROR" -o /tmp/files.txt
+          curl -fsSL --max-time 60 --retry 3 "$BASE/redirects.txt?mirror=$MIRROR" -o /tmp/redirects.txt
           git show HEAD:.github/workflows/publish.yml > /tmp/publish.yml
           find . -mindepth 1 -maxdepth 1 ! -name .git ! -name CNAME -exec rm -rf {} +
           mkdir -p .github/workflows
@@ -28,7 +29,7 @@ jobs:
           touch .nojekyll
           cp /tmp/files.txt files.txt
           cp /tmp/redirects.txt redirects.txt
-          get() { mkdir -p "$(dirname "$2")"; curl -fsSL --max-time 60 --retry 3 "$BASE$1" -o "$2"; }
+          get() { mkdir -p "$(dirname "$2")"; curl -fsSL --max-time 60 --retry 3 "$BASE$1?mirror=$MIRROR" -o "$2"; }
           while IFS= read -r p; do
             [ -n "$p" ] || continue
             case "$p" in
