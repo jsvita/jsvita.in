@@ -24,7 +24,7 @@ jobs:
           mkdir -p .github/workflows
           cp /tmp/publish.yml .github/workflows/publish.yml
           touch .nojekyll
-          get() { curl -fsSL --max-time 60 --retry 3 "$BASE$1" -o "$2"; }
+          get() { mkdir -p "$(dirname "$2")"; curl -fsSL --max-time 60 --retry 3 "$BASE$1" -o "$2"; }
           get "/" "index.html"
           for p in founder admin web-development ai-automation branding consultation connect privacy terms thankyou; do get "/$p" "$p.html"; done
           for p in cafe salon interiors; do get "/demos/$p" "demos/$p.html"; done
